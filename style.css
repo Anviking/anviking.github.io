@@ -92,6 +92,54 @@ body {
   100% {opacity:1;}
 }
 
+.code-block {
+	padding: 1rem;
+	overflow-x: auto;
+	background: #edf5fb;
+	color: #16416f;
+	border: 1px solid #c6deee;
+	border-radius: 6px;
+	font: 0.8rem/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+	tab-size: 4;
+}
+
+.code-block code {
+	font: inherit;
+}
+
+/* Prism tokens: keep the site's navigation span spacing out of code. */
+.code-block .token {
+	padding: 0;
+}
+
+.code-block .token.comment {
+	color: #526675;
+}
+
+.code-block .token.keyword,
+.code-block .token.operator {
+	color: #753da6;
+}
+
+.code-block .token.function,
+.code-block .token.builtin {
+	color: #006779;
+}
+
+.code-block .token.number,
+.code-block .token.boolean {
+	color: #9b4515;
+}
+
+.code-block .token.string,
+.code-block .token.char {
+	color: #276537;
+}
+
+.code-block .token.constant {
+	color: #234faa;
+}
+
 /* Reusable full-height hero with optional scrolling content.
    Set --hero-image and matching --hero-top-color / --hero-bottom-color
    on .hero-page in the page's stylesheet. Enable with data-scrollable="true". */
