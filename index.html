@@ -1,78 +1,17 @@
 <!DOCTYPE html>
 <!-- Set data-scrollable="false" (or remove it) to restore the original hero-only layout. -->
-<html class="bg" data-scrollable="true">
+<html class="bg hero-page" data-scrollable="true">
 <head>
 	<link rel="stylesheet" type="text/css" href="style.css">
 	<link href="https://fonts.googleapis.com/css?family=EB+Garamond|Montserrat:500" rel="stylesheet">
-	<style type="text/css">
-		.bg {
-			background: url(img/ice.jpg) no-repeat;
-      background-size: fill;
-      background-position: 10% 0%;
-      /* Full height */
-      height: 100%;
-      /* Center and scale the image nicely */
-      background-repeat: no-repeat;
-      background-size: cover;
-		}
-
-		.hero {
-			display: contents;
-		}
-
-		.below-hero {
-			display: none;
-		}
-
-		.bg[data-scrollable="true"] {
-			/* Average colors of the image's top and bottom edges. */
-			--sky-color: #abe5ff;
-			--ocean-color: #3d97fb;
-			--fade-start: 75%;
-			height: auto;
-			min-height: 100%;
-			/* Safari uses the root background color during rubber-band scrolling. */
-			background: var(--sky-color) linear-gradient(to bottom,
-				var(--sky-color) 10vh, var(--ocean-color) 75vh) no-repeat;
-		}
-
-		.bg[data-scrollable="true"]::before {
-			content: "";
-			position: absolute;
-			top: 0;
-			left: 0;
-			width: 100%;
-			height: 100vh;
-			background: url(img/ice.jpg) no-repeat 10% 0% / cover;
-			-webkit-mask-image: linear-gradient(to bottom, transparent, #000 10%, #000 var(--fade-start), transparent);
-			mask-image: linear-gradient(to bottom, transparent, #000 10%, #000 var(--fade-start), transparent);
-			pointer-events: none;
-		}
-
-		.bg[data-scrollable="true"] body {
-			position: relative;
-		}
-
-		.bg[data-scrollable="true"] .hero {
-			display: flow-root;
-			/* Account for the existing body's top padding. */
-			min-height: calc(100vh - 20px);
-		}
-
-		.bg[data-scrollable="true"] .below-hero {
-			display: block;
-			min-height: 50vh;
-			padding: 40px 0;
-			color: #102f50;
-		}
-
-		.bg[data-scrollable="true"] .below-hero p,
-		.bg[data-scrollable="true"] .below-hero a {
-			color: inherit;
-		}
-
-		.bg[data-scrollable="true"] .below-hero a {
-			text-decoration: underline;
+	<style>
+		/* Image and palette for this page; layout and fades live in style.css. */
+		.hero-page {
+			--hero-image: url(img/ice.jpg);
+			--hero-position: 10% 0%;
+			--hero-top-color: #abe5ff;
+			--hero-bottom-color: #3d97fb;
+			--hero-content-color: #102f50;
 		}
 	</style>
 	<title></title>
