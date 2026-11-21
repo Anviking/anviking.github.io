@@ -1,0 +1,37 @@
+.blog-page {
+  min-height: 100%;
+  background: #abe5ff url(img/ice.jpg) no-repeat fixed 10% 0% / cover;
+}
+.blog-content {
+  box-sizing: border-box;
+  max-width: 940px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 32px clamp(20px, 6vw, 80px) 64px;
+  background: #fcfdff;
+  color: #16416f;
+}
+.blog-content h1 {
+  font-size: clamp(2rem, 6vw, 3rem);
+  color: #16416f;
+  text-shadow: none;
+}
+.blog-content h2, .blog-content h3 {
+  margin: 1.5em 0 0.5em;
+  color: #16416f;
+}
+.blog-content p { max-width: 65ch; }
+.blog-content nav { display: flex; gap: 1rem; }
+.blog-content a { text-decoration: underline; }
+.blog-content time { color: #4d6b73; font-size: 0.8rem; }
+.blog-content img { max-width: 100%; height: auto; }
+.blog-content pre { margin: 1.5rem 0; }
+.blog-content :not(pre) > code {
+  padding: 0.1em 0.25em;
+  background: #edf5fb;
+  font-size: 0.85em;
+}
+.blog-content blockquote { margin-left: 0; padding-left: 1rem; border-left: 3px solid #c6deee; }
+.post-list { padding: 0; list-style: none; }
+.post-list li { padding: 1.5rem 0; border-bottom: 1px solid #c6deee; }
+.post-list h2 { margin-top: 0.5rem; }
